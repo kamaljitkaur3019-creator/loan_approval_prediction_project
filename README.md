@@ -8,6 +8,7 @@ The main objectives of this project are:
 - Identify factors affecting loan approval.
 - Visualize important patterns using interactive charts.
 - Provide meaningful insights from the dataset.
+- Provide a Loan Analysis Assistant to answer questions and explore applicant information easily.
 ---
 ## 📂 DATASET
 - **Dataset Name:** LOAN APPROVAL DATASET
@@ -24,12 +25,14 @@ The main objectives of this project are:
 - Seaborn
 - Jupyter Notebook
 - GitHub
+- Question-Based Loan Analysis Assistant
 ---
 ## 🔄️ PROJECT WORKFLOW
 - 📥 Load the dataset
 - 🧹 Clean and preprocess the data
 - 🔍 Explore the dataset
 - 📊 Create interactive visuaizations
+- 🤖 Ask Questions Using Loan Assistant
 - 🔍 Analyze important patterns
 - 🖥️ Display results using Streamlit
 ---
@@ -62,6 +65,7 @@ The dataset contains the following features:
 - Asset Analysis
 - Correlation Heatmap
 - Interactive Graphs
+- Loan Analysis Assistant
 ---
 ## 📈 VISUALIZATIONS
 The dashboard includes:
@@ -113,15 +117,16 @@ Through this project, I learned:
 ---
 ## 📁 PROJECT FILES
 - 'loan_app.py' - Streamlit application
+- 'loan_assistant.py' - Loan Analysis Assistant
 - 'loan_approval_dataset.csv' - Dataset
 - 'requirements.txt' - Required libraries
 - 'README.md' - Project documentation
 ---
 ## 📷 DASHBOARD PREVIEW
-![Loan Approval Dashboard](dashboard.jpeg)
+![Loan Approval Dashboard](dashboardfront-l.aa.jpeg)
 ---
 ## 📌 CONCLUSION
-#### This project demonstrates how data analysis and interactive visualizations can help understand the factors affecting loan approval. The dashboard provides clear insights into applicant information and loan approval trends.
+#### This project demonstrates how data analysis and interactive visualizations can help understand the factors affecting loan approval. The dashboard provides clear insights into applicant information and loan approval trends.The Loan Analysis Assistant allows users to explore loan applicants and get answers to predefined questions using dataset information.
 ---
 ## 👩‍💻 AUTHOR
 - **KAMALJIT KAUR**
