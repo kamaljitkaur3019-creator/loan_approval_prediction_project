@@ -31,6 +31,7 @@ st.sidebar.write("📥 Load Dataset")
 st.sidebar.write("🔍 Explore Data")
 st.sidebar.write("🧹 Clean Data")
 st.sidebar.write("📊 Visualize Data")
+st.sidebar.write("🤖 Ask Questions Using Loan Assistant")
 st.sidebar.write("💡 Generate Insights")
 st.sidebar.write("🏁 Final Conclusion")
 st.sidebar.divider()
@@ -62,13 +63,16 @@ if menu == "🏠 HOME":
     - This project provides an interactive dashboard for analyzing loan approval data.
     - Different graphs are used to present the data in a clear and easy-to-understand format.
     - The dashboard helps users quickly explore the dataset and understand important patterns.
+    - A Loan Analysis Assistant is added to help users explore approved and rejected applicants.
+    - Users can select questions and get answers based on the information available in the loan dataset.
     """)
     st.divider()
     st.subheader("🎯 PROJECT OBJECTIVES")
     st.markdown("""
     - Analyze the LOAN APPROVAL DATASET USIBNG Python and Streamlit.
     - Perform data exploration and data preprocessing for better data understanding.
-    - Visualize key insights through an interactive Streamlit Dashboard. 
+    - Visualize key insights through an interactive Streamlit Dashboard.
+    - Provide a Loan Analysis Assistant to answer questions and explore applicant information easily. 
     """)
     st.markdown("---")
     st.subheader("🛠️ TECHNOLOGIES USED")
@@ -79,6 +83,7 @@ if menu == "🏠 HOME":
     st.write("- Seaborn")
     st.write("- Matplotlib")
     st.write("- Streamlit")
+    st.write("- Question-Based Loan Analysis Assistant")
     st.markdown("---")
     st.subheader("🗂️ DATASET SOURCE")
     st.markdown("""
@@ -99,6 +104,7 @@ elif menu == "📂 DATASET":
     - This project analyzes loan approval data to understand the factors that affect loan approval decisions.
     - The dataset includes applicant details such as income, CIBIL score, education, employment status, loan amount, and assets.
     - Different data visualization techniques are used to identify patterns, trends, and relationships in the dataset.
+    - This project analyzes loan applicant through dta visulization and a Loan Analysis Assistant that provides answers to users's questions.
     - The main goal of this project is to gain useful insights from the data and better understand the loan approval process.
     """)
     st.divider()
@@ -369,13 +375,13 @@ elif menu == "📊 EDA ANALYSIS":
     st.divider()
 elif menu == "💬 LOAN ANALYSIS ASSISTANT":
     render_loan_assistant(df)
-    st.divider()
 elif menu == "📌 ABOUT":
     st.title("📌 PROJECT CONCLUSION")
     st.write("""
     - This project analyzes the Loan Approval Dataset using Python and Streamlit.
     - Data exploration, preprocessing, and interactive visualizations were used to understand the dataset and identify important patterns.
     - The dashboard presents the analysis in a simple, clear, and user-friendly way, making it easier to understand the factors related to loan approval.
+    - The Loan Analysis Assistant allows users to explore loan applicants and get answers to predefined questions using dataset information.
     """)
     st.divider()
     st.subheader("🗂️ DATASET SOURCE")
@@ -401,6 +407,7 @@ elif menu == "📌 ABOUT":
     - The analysis helps identify patterns and relationships that influence loan approval decisions.
     - Various charts and graphs are used to present the data in a clear and easy-to-understand way.
     - Overall, the project provides meaningful insights into the loan approval process and applicant profiles.
+    - The Loan Analysis Assistant makes it easier to explore approved and rejected applicants and important information through questions.
     """)
     st.divider()
     st.subheader("🎯 WHY DID WE CHOOSE THIS PROJECT?")
@@ -422,6 +429,7 @@ elif menu == "📌 ABOUT":
     - It presents complex data in a simple and interactive dashboard.
     - It supports better analysis and decision-making through visualizations.
     - It improves data analysis and visualization skills using Python and Streamlit.
+    - It allows users to get answers to common loan releted questions easily. 
     """)
     st.divider()
     st.success("✅ Loan Approval Analysis Dashboard Completed Successfully")

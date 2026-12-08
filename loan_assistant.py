@@ -162,7 +162,7 @@ def render_loan_assistant(df):
     st.subheader("Select Loan Status")
     st.markdown("""
     <style>
-    div[data-testid="stRadio"] div[role="radiogroup"] {gap: 100px;}
+    div[data-testid="stRadio"] div[role="radiogroup"] {gap: 200px;}
     div[data-testid="stRadio"] div[role="radiogroup"] label {border: 2px solid black !important;border-radius: 30px !important;padding: 40px 40px !important;}
     </style>
     """, unsafe_allow_html=True)
