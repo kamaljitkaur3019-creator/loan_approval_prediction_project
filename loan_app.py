@@ -4,6 +4,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
 import plotly.express as px
+from loan_assistant import render_loan_assistant
 st.set_page_config(page_title="🏦 LOAN APPROVAL ANALYSIS DASHBOARD", layout="wide")
 st.sidebar.image("bank_logo.png",width=120)
 st.sidebar.title("LOAN APPROVAL ANALYSIS DASHBOARD")
@@ -20,6 +21,7 @@ menu = st.sidebar.selectbox(
         "🏠 HOME",
         "📂 DATASET",
         "📊 EDA ANALYSIS",
+        "💬 LOAN ANALYSIS ASSISTANT",
         "📌 ABOUT",
     ]
 )
@@ -43,11 +45,14 @@ if menu == "🏠 HOME":
     st.divider()
     col1, col2, col3 = st.columns(3)
     with col1:
-        st.metric("📄 TOTAL RECORDS", df.shape[0])
+        with st.container(border=True):
+            st.metric("📄 TOTAL RECORDS", df.shape[0])
     with col2:
-        st.metric("📋 TOTAL COLUMNS", df.shape[1])
+        with st.container(border=True):
+            st.metric("📋 TOTAL COLUMNS", df.shape[1])
     with col3:
-        st.metric("❌ MISSING VALUES", df.isnull().sum().sum())
+        with st.container(border=True):
+            st.metric("❌ MISSING VALUES", df.isnull().sum().sum())
     st.divider()
     st.subheader("📖 ABOUT PROJECT")
     st.write("""
@@ -66,7 +71,7 @@ if menu == "🏠 HOME":
     - Visualize key insights through an interactive Streamlit Dashboard. 
     """)
     st.markdown("---")
-    st.write("🛠️ TECHNOLOGIES USED")
+    st.subheader("🛠️ TECHNOLOGIES USED")
     st.write("- Python")
     st.write("- Pandas")
     st.write("- NumPy")
@@ -361,6 +366,9 @@ elif menu == "📊 EDA ANALYSIS":
     """)
     st.divider()
     st.success("✅ Graphical Visualization Completed Successfully")
+    st.divider()
+elif menu == "💬 LOAN ANALYSIS ASSISTANT":
+    render_loan_assistant(df)
     st.divider()
 elif menu == "📌 ABOUT":
     st.title("📌 PROJECT CONCLUSION")
